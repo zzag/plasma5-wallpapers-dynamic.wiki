@@ -1,0 +1,1 @@
+* [Earth](https://github.com/eogan/earth-dynamic-wallpaper)
