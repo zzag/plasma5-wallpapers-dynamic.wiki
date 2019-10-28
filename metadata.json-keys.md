@@ -22,11 +22,11 @@ The type of the dynamic wallpaper. Possible values: solar and timed.
 
 #### Azimuth
 
-The azimuth angle of the Sun, in degrees.
+The azimuth angle of the Sun, in decimal degrees.
 
 #### Elevation
 
-The altitude of the Sun, in degrees.
+The altitude of the Sun, in decimal degrees.
 
 # Timed metadata
 
