@@ -2,11 +2,11 @@
 
 - **Id**
 
-  The unique id of the dynamic wallpaper.
+  The unique id of the dynamic wallpaper. This key is required.
 
 - **Name**
 
-  The user visible name of the dynamic wallpaper, it will be displayed below the preview image.
+  The user visible name of the dynamic wallpaper, it will be displayed below the preview image. This key is required.
 
 
 # Wallpaper
@@ -17,7 +17,7 @@
 
 - **Smooth**
 
-  A boolean value that specifies whether wallpaper images can be blended.
+  A boolean value that specifies whether wallpaper images can be blended. This key is optional.
 
   `plasma5-wallpapers-dynamic` may need to blend a couple of images to produce an image that reflects the user's light situation as accurately as possible. However, in some cases, blending images can cause more harm than good, for example if the dynamic wallpaper contains a few moving objects. In order to prevent blending wallpaper images, set this key to `false`.
 
