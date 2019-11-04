@@ -17,7 +17,7 @@
 
 - **Smooth**
 
-  A boolean that specifies whether wallpaper images can be blended.
+  A boolean value that specifies whether wallpaper images can be blended.
 
   `plasma5-wallpapers-dynamic` may need to blend a couple of images to produce an image that reflects the user's light situation as accurate as possible. However, in some cases, blending images can cause more harm than good, for example if the dynamic wallpaper contains a few moving objects. In order to prevent blending wallpaper images, set this key to `false`.
 
