@@ -27,7 +27,7 @@ Rule of thumb: if the contents of the wallpaper is mostly static, i.e. there are
 
 #### Type
 
-The type of the dynamic wallpaper. Possible values: solar and timed.
+The type of the dynamic wallpaper. Possible values: `solar` and `timed`.
 
 The default is `solar`.
 
