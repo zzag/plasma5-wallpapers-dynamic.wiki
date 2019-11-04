@@ -3,6 +3,6 @@
   ![Lakeside](https://github.com/hugotrsd/dynamicwallpaper-lakeside-louis-coyle/blob/master/contents/images/preview_small.jpg)
 
 
-## Obsolete
+## Outdated
 
 * [Earth](https://github.com/eogan/earth-dynamic-wallpaper)
