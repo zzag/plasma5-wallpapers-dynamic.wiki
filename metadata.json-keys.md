@@ -21,7 +21,7 @@ A boolean that specifies whether wallpaper images can be blended.
 
 `plasma5-wallpapers-dynamic` may need to blend a couple of images to produce an image that reflects the user's light situation as accurate as possible. However, in some cases, blending images can cause more harm than good, for example if the dynamic wallpaper contains a few moving objects. In order to prevent blending wallpaper images, set this key to `false`.
 
-Default value is `true`.
+The default is `true`.
 
 Rule of thumb: if the contents of the wallpaper is mostly static, i.e. there are no moving objects, set this field to `true`; otherwise to `false`.
 
@@ -29,7 +29,7 @@ Rule of thumb: if the contents of the wallpaper is mostly static, i.e. there are
 
 The type of the dynamic wallpaper. Possible values: solar and timed.
 
-Default value is `solar`.
+The default is `solar`.
 
 
 # Solar metadata
