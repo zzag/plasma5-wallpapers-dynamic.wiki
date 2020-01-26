@@ -53,7 +53,7 @@
   time = the number of seconds since the start of the day / 86400
   ```
 
-In order to make life easier for yourself, you could use a Python script to compute `Time` field
+In order to make life easier for yourself, you could use a Python script to compute the `Time` field
 
 ```python
 #!/usr/bin/env python3
