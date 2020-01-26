@@ -76,15 +76,15 @@ print((datetime - midnight).total_seconds() / 86400)
 Example usage
 
 ```
-$ ./convert-time.py '10:44 AM'
+$ ./convert-time.py "10:44 AM"
 0.44722222222222224
 
-$ ./convert-time.py '10:44'
+$ ./convert-time.py "10:44"
 0.44722222222222224
 
-$ ./convert-time.py '10:44 PM'
+$ ./convert-time.py "10:44 PM"
 0.9472222222222222
 
-$ ./convert-time.py '22:44'
+$ ./convert-time.py "22:44"
 0.9472222222222222
 ```
