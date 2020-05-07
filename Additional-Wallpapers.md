@@ -11,6 +11,9 @@
 * [Old House](https://github.com/resindrake/plasma5-wallpapers-dynamic-old-house)  
 ![](https://github.com/resindrake/plasma5-wallpapers-dynamic-old-house/blob/master/contents/images/old-house-preview.jpg)
 
+### Solar Wallpaper Based on CGP Grey's Spaceship You
+* [Spaceship You - Creative](https://github.com/karmanyaahm/plasma5-wallpapers-dynamic-spaceship-you-creative)  
+![](https://github.com/karmanyaahm/plasma5-wallpapers-dynamic-spaceship-you-creative/blob/master/contents/images/preview.jpg)
 
 ## Outdated
 
